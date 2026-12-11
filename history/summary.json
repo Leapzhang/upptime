@@ -11,10 +11,10 @@
     "uptimeMonth": "98.38%",
     "uptimeYear": "99.78%",
     "time": 132,
-    "timeDay": 54,
-    "timeWeek": 95,
-    "timeMonth": 108,
-    "timeYear": 116,
+    "timeDay": 118,
+    "timeWeek": 102,
+    "timeMonth": 110,
+    "timeYear": 117,
     "dailyMinutesDown": {
       "2025-12-14": 15,
       "2025-12-19": 32,
@@ -40,10 +40,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 190,
-    "timeDay": 40,
-    "timeWeek": 132,
-    "timeMonth": 181,
-    "timeYear": 187,
+    "timeDay": 198,
+    "timeWeek": 105,
+    "timeMonth": 180,
+    "timeYear": 188,
     "dailyMinutesDown": {}
   },
   {
@@ -58,10 +58,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 277,
-    "timeDay": 302,
-    "timeWeek": 295,
-    "timeMonth": 254,
-    "timeYear": 272,
+    "timeDay": 304,
+    "timeWeek": 305,
+    "timeMonth": 260,
+    "timeYear": 273,
     "dailyMinutesDown": {}
   },
   {
@@ -70,18 +70,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel4.qqnews.pp.ua.ico",
     "slug": "serv00",
     "status": "down",
-    "uptime": "23.81%",
+    "uptime": "23.78%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 572,
-    "timeDay": 210,
-    "timeWeek": 481,
-    "timeMonth": 461,
-    "timeYear": 524,
+    "timeDay": 397,
+    "timeWeek": 466,
+    "timeMonth": 453,
+    "timeYear": 523,
     "dailyMinutesDown": {
-      "2026-12-10": 739,
+      "2026-12-11": 780,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -444,8 +445,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   },
   {
@@ -454,18 +454,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel10.qqnews.pp.ua.ico",
     "slug": "serv00-panel10",
     "status": "down",
-    "uptime": "23.90%",
+    "uptime": "23.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 524,
-    "timeDay": 212,
-    "timeWeek": 438,
-    "timeMonth": 426,
-    "timeYear": 487,
+    "time": 523,
+    "timeDay": 385,
+    "timeWeek": 442,
+    "timeMonth": 422,
+    "timeYear": 486,
     "dailyMinutesDown": {
-      "2026-12-10": 740,
+      "2026-12-11": 780,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -828,8 +829,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   },
   {
@@ -838,18 +838,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel102.qqnews.pp.ua.ico",
     "slug": "serv00-panel102",
     "status": "down",
-    "uptime": "23.26%",
+    "uptime": "23.23%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 515,
-    "timeDay": 210,
-    "timeWeek": 430,
-    "timeMonth": 402,
-    "timeYear": 462,
+    "timeDay": 521,
+    "timeWeek": 445,
+    "timeMonth": 405,
+    "timeYear": 461,
     "dailyMinutesDown": {
-      "2026-12-10": 740,
+      "2026-12-11": 780,
+      "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -1212,8 +1213,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   }
 ]
